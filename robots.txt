@@ -1,0 +1,36 @@
+# 847junk - robots.txt
+# https://847junk.com
+
+User-agent: *
+Allow: /
+Disallow: /flat-rate-form.html
+Disallow: /full-service-form.html
+
+# Allow legitimate AI crawlers (good for AI search visibility)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Block aggressive scrapers
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+# Sitemap
+Sitemap: https://847junk.com/sitemap.xml

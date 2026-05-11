@@ -1,0 +1,27 @@
+{
+  "name": "847junk Junk Removal",
+  "short_name": "847junk",
+  "description": "Lake County IL junk removal — flat-rate curbside from $99 plus hoarding, estate, and business cleanouts.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#FFE000",
+  "background_color": "#FFFFFF",
+  "lang": "en-US",
+  "categories": ["business", "utilities", "lifestyle"],
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

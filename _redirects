@@ -1,0 +1,18 @@
+# Netlify _redirects for 847junk
+# Clean URLs and common redirect patterns
+
+# Force HTTPS (Netlify handles this automatically but explicit is good)
+http://847junk.com/* https://847junk.com/:splat 301!
+http://www.847junk.com/* https://847junk.com/:splat 301!
+https://www.847junk.com/* https://847junk.com/:splat 301!
+
+# Common alternate paths -> canonical
+/quote          /full-service-form.html  301
+/book           /flat-rate-form.html     301
+/booking        /flat-rate-form.html     301
+/hoarding       /hoarding-cleanout-lake-county.html  301
+/estate         /full-service-form.html  301
+/contact        /#contact                301
+
+# 404 fallback
+/*              /404.html                404

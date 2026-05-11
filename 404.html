@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Page not found | 847junk</title>
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#FFE000" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<style>
+:root { --yellow:#FFE000; --black:#1A1A1A; --green:#2E8B3A; --white:#FFFFFF; --gray-600:#5a5a5a; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: var(--white); color: var(--black);
+  min-height: 100vh; display: grid; place-items: center;
+  padding: 40px 24px;
+}
+.box {
+  max-width: 560px; text-align: center;
+  background: var(--white); border: 3px solid var(--black);
+  border-radius: 8px; padding: 56px 40px;
+  box-shadow: 8px 8px 0 0 var(--black);
+}
+.code {
+  font-family: 'Archivo', sans-serif; font-weight: 900;
+  font-size: clamp(80px, 16vw, 130px);
+  line-height: 0.9; color: var(--yellow);
+  -webkit-text-stroke: 3px var(--black);
+  margin-bottom: 12px; letter-spacing: -0.04em;
+}
+h1 {
+  font-family: 'Archivo', sans-serif; font-weight: 800;
+  font-size: clamp(24px, 4vw, 32px); margin-bottom: 14px;
+  letter-spacing: -0.02em;
+}
+p { color: var(--gray-600); font-size: 16px; line-height: 1.55; margin-bottom: 28px; }
+.btn-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+a {
+  display: inline-block; padding: 14px 24px;
+  font-weight: 700; font-size: 15px; text-decoration: none;
+  border: 3px solid var(--black); border-radius: 4px;
+  transition: transform 0.12s, box-shadow 0.12s;
+}
+a.primary { background: var(--yellow); color: var(--black); box-shadow: 4px 4px 0 0 var(--black); }
+a.primary:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 0 var(--black); }
+a.ghost { background: var(--white); color: var(--black); }
+a.ghost:hover { background: var(--black); color: var(--yellow); }
+</style>
+</head>
+<body>
+  <div class="box">
+    <div class="code">404</div>
+    <h1>That page hauled itself away.</h1>
+    <p>The page you're looking for doesn't exist or got moved. Let's get you back on track.</p>
+    <div class="btn-row">
+      <a href="/" class="primary">Back to home</a>
+      <a href="tel:8475550100" class="ghost">Call (847) 555-0100</a>
+    </div>
+  </div>
+</body>
+</html>
