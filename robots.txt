@@ -3,8 +3,7 @@
 
 User-agent: *
 Allow: /
-Disallow: /flat-rate-form.html
-Disallow: /full-service-form.html
+Disallow: /quote.html
 
 # Allow legitimate AI crawlers (good for AI search visibility)
 User-agent: GPTBot
